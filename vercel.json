@@ -1,0 +1,1 @@
+{ "rewrites": [{ "source": "/api/grade", "destination": "/api/grade" }] }
